@@ -45,11 +45,17 @@
   }
 
   function clearGACookies() {
-    var host = location.hostname.replace(/^www\./, '');
+    // GA เขียนคุกกี้ไว้ที่โดเมนแม่ระดับบนสุดที่เขียนได้ จึงไล่ลบทุกระดับของชื่อโดเมน
+    var parts = location.hostname.split('.');
+    var domains = [''];
+    for (var i = 0; i < parts.length - 1; i++) {
+      var d = parts.slice(i).join('.');
+      domains.push(d, '.' + d);
+    }
     document.cookie.split(';').forEach(function (c) {
       var name = c.split('=')[0].trim();
       if (name === '_ga' || name.indexOf('_ga_') === 0) {
-        ['', host, '.' + host].forEach(function (d) {
+        domains.forEach(function (d) {
           document.cookie = name + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
         });
       }
