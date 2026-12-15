@@ -8,7 +8,7 @@
 |---|---|
 | `index.html` | `/` หน้าแรก |
 | `courses.html` | `/courses` รวมคลาส |
-| `about.html` | `/about` เกี่ยวกับ H.O.P. |
+| `about.html` | `/about` Our Crew: ทีมผู้สอน Class Director และทีมงาน |
 | `mission.html` | `/mission` Our Mission |
 | `ceo-in-charge.html` | `/ceo-in-charge` |
 | `aero-builders.html` | `/aero-builders` |
