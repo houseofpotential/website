@@ -11,7 +11,7 @@
 | `about.html` | `/about` Our Crew: ทีมผู้สอน Class Director และทีมงาน |
 | `mission.html` | `/mission` Our Mission |
 | `ceo-in-charge.html` | `/ceo-in-charge` |
-| `aero-builders.html` | `/aero-builders` |
+| `aero-builders.html` | `/aero-builders` (ซ่อนชั่วคราว: ไม่มีลิงก์ในเว็บ ไม่อยู่ใน sitemap และ `_redirects` พาไป `/courses` จนกว่าจะสั่งเปิด) |
 | `first-stage.html` | `/first-stage` |
 | `critical-thinking.html` | `/critical-thinking` |
 | `wisdom-talk.html` | `/wisdom-talk` |
